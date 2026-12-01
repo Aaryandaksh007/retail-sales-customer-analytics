@@ -1,0 +1,26 @@
+product_id,product_name,category,unit_price
+P001,Wireless Mouse,Electronics,6619.31
+P002,Keyboard,Electronics,3831.47
+P003,Headphones,Electronics,7323.53
+P004,Monitor,Electronics,5982.1
+P005,Webcam,Electronics,963.56
+P006,Desk Lamp,Home,8297.18
+P007,Storage Box,Home,6512.68
+P008,Water Bottle,Home,6720.06
+P009,Bedsheet,Home,1245.91
+P010,Cookware Set,Home,3927.21
+P011,Backpack,Fashion,3265.04
+P012,T-Shirt,Fashion,7890.68
+P013,Sneakers,Fashion,5536.96
+P014,Wallet,Fashion,7025.38
+P015,Jacket,Fashion,3869.21
+P016,Data Science Handbook,Books,2070.63
+P017,Fiction Novel,Books,4794.15
+P018,Business Strategy,Books,710.96
+P019,Cookbook,Books,7065.89
+P020,Biography,Books,5435.45
+P021,Yoga Mat,Sports,6487.29
+P022,Dumbbell Set,Sports,3129.66
+P023,Football,Sports,8256.21
+P024,Running Bottle,Sports,7610.77
+P025,Resistance Band,Sports,6656.15
