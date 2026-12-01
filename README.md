@@ -77,5 +77,4 @@ retail_analytics_portfolio/
 2. **Product Performance:** category sales, top products, units vs. net sales.
 3. **Customer & Region:** repeat-customer share, top customers, regional contribution.
 
-## How to explain this project
-Use the interview guide in `docs/interview_guide.md`. Be transparent that you designed and built the workflow using generated practice data. You should be able to explain every metric, cleaning rule, SQL query, and design choice before listing it as completed work.
+
